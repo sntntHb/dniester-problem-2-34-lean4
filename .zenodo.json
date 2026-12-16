@@ -1,0 +1,16 @@
+{
+  "title": "Disproof of Dniester Notebook Problem 2.34 (A. N. Grishkov)",
+  "description": "Standalone, first-principles Lean 4 (v4.36.0, Init-only, zero external imports) formalization and Python verification of the negative resolution of Problem 2.34 (posed by A. N. Grishkov) from The Dniester Notebook: Unsolved Problems in the Theory of Rings and Modules (4th ed., 1993; English translation, 2006; MATH-10009).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
